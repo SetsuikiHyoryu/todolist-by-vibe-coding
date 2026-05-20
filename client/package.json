@@ -1,0 +1,11 @@
+{
+  "name": "todolist-client",
+  "private": true,
+  "scripts": {
+    "build": "tsc && node -e \"require('fs').cpSync('styles','dist/styles',{recursive:true})\"",
+    "watch": "tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  }
+}
